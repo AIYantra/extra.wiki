@@ -1,0 +1,1 @@
+[Repo](https://github.com/AIYantra/extra) · [Website](https://extra.yantraos.com) · [Ask DeepWiki](https://deepwiki.com/AIYantra/extra) · [yantraOS](https://yantraos.com) · MIT License, © 2026 Euryale Ferox Private Limited
